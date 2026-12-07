@@ -71,7 +71,7 @@ Currently in `src/data/site.js`, taken from the existing MMEink and 48 Wall
 Street sites. Confirm each is right for Michael personally:
 
 - Email — `mtardi@mmeink.com`
-- Phone — `212-971-5353`
+- Phone — `877-885-0705`
 - LinkedIn — `linkedin.com/in/michael-tardi`
 - Instagram — `instagram.com/mmeink` *(is there a personal account instead?)*
 

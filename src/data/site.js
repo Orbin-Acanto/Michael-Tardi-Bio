@@ -12,7 +12,7 @@ export const site = {
   title: 'Entrepreneur & Hospitality Executive',
   tagline: "Don't Be Tardi for the Party.",
   email: 'mtardi@mmeink.com',
-  phone: '212-971-5353',
+  phone: '877-885-0705',
   company: { name: 'MME Worldwide', url: 'https://www.mmeink.com' },
   social: {
     linkedin: 'https://www.linkedin.com/in/michael-tardi/',
