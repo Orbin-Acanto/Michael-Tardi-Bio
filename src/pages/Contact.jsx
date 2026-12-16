@@ -14,6 +14,7 @@ const EMPTY = {
   phone: '',
   inquiryType: '',
   message: '',
+  subscribe: true,
 };
 
 function validate(f) {
@@ -258,6 +259,15 @@ export default function Contact() {
                   />
                   {errors.message && <p className="field__error">{errors.message}</p>}
                 </div>
+
+                <label className="form__optin">
+                  <input
+                    type="checkbox"
+                    checked={fields.subscribe}
+                    onChange={(ev) => setFields((f) => ({ ...f, subscribe: ev.target.checked }))}
+                  />
+                  Send me news and updates from Michael Tardi
+                </label>
 
                 {serverError && (
                   <p className="form__server-error" role="alert">
